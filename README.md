@@ -32,7 +32,7 @@
 ### 1. 只部署快速隧道（默认，零 Cloudflare 账号）
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yishaoqing/sing-box-argo-warp/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/yishaoqing123/sing-box-argo-warp/main/install.sh | sudo bash
 ```
 
 装完后脚本会自动等待快速隧道域名生效并逐个验证节点。**首次拿到 `*.trycloudflare.com` 域名后，DNS 生效可能要等几分钟到二十分钟**；脚本最多等 300 秒，之后 `argo-sub-sync.timer` 每 2 分钟会自动再试。
@@ -42,7 +42,7 @@ curl -fsSL https://raw.githubusercontent.com/yishaoqing/sing-box-argo-warp/main/
 在 Cloudflare 后台建一个 API Token（权限见[下文](#cloudflare-api-token-权限)），然后：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yishaoqing/sing-box-argo-warp/main/install.sh \
+curl -fsSL https://raw.githubusercontent.com/yishaoqing123/sing-box-argo-warp/main/install.sh \
   | sudo bash -s -- --token <CF_API_TOKEN> --domain example.com
 ```
 
@@ -52,7 +52,7 @@ curl -fsSL https://raw.githubusercontent.com/yishaoqing/sing-box-argo-warp/main/
 ### 3. 从仓库 clone 安装（可看源码）
 
 ```bash
-git clone https://github.com/yishaoqing/sing-box-argo-warp.git
+git clone https://github.com/yishaoqing123/sing-box-argo-warp.git
 cd sing-box-argo-warp
 sudo bash install.sh            # 或者带 --token/--domain 参数
 ```

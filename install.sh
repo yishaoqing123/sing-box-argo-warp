@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # sing-box + Cloudflare WARP + Cloudflare Argo Tunnel 一键部署
 #
-#   curl -fsSL https://raw.githubusercontent.com/yishaoqing/sing-box-argo-warp/main/install.sh | sudo bash
+#   curl -fsSL https://raw.githubusercontent.com/yishaoqing123/sing-box-argo-warp/main/install.sh | sudo bash
 #
 # 可选参数（传给 bash）：
 #   ... | sudo bash -s -- --token <CF_API_TOKEN> --domain example.com
@@ -10,7 +10,7 @@
 
 set -Eeuo pipefail
 
-REPO="yishaoqing/sing-box-argo-warp"
+REPO="yishaoqing123/sing-box-argo-warp"
 BRANCH="${SBAW_BRANCH:-main}"
 SINGBOX_VERSION="${SINGBOX_VERSION:-1.12.12}"
 WGCF_VERSION="${WGCF_VERSION:-2.3.1}"
